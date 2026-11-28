@@ -3625,7 +3625,8 @@
         "5887681": [],
         "5846029": [
             "id:14801616|assist|1114554",
-            "id:14801871|assist|1114554"
+            "id:14801871|assist|1114554",
+            "id:14802098"
         ],
         "5803007": []
     },
@@ -5611,7 +5612,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011516+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:20:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:21:14.923587+03:30",
             "final_complete": false
         },
         "5846029": {
@@ -5645,9 +5646,9 @@
                     "ongoing": true,
                     "scoreStr": "2 - 3",
                     "liveTime": {
-                        "short": "62‎’‎",
+                        "short": "63‎’‎",
                         "shortKey": "",
-                        "long": "61:17",
+                        "long": "62:02",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5662,7 +5663,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011684+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:20:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:21:14.923587+03:30",
             "final_complete": false
         },
         "5887681": {
@@ -5696,9 +5697,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 2",
                     "liveTime": {
-                        "short": "85‎’‎",
+                        "short": "86‎’‎",
                         "shortKey": "",
-                        "long": "84:37",
+                        "long": "85:22",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5713,7 +5714,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011833+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:20:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:21:14.923587+03:30",
             "final_complete": false
         },
         "5885601": {
@@ -5761,7 +5762,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011890+03:30",
             "finished_seen_at": "2026-11-28T22:31:17.660100+03:30",
-            "next_check_at": "2026-11-28T23:25:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:26:14.923587+03:30",
             "final_complete": false
         },
         "1000020617": {
@@ -5800,7 +5801,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012003+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:20:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:21:14.923587+03:30",
             "final_complete": false
         },
         "5803007": {
@@ -5834,9 +5835,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 0",
                     "liveTime": {
-                        "short": "5‎’‎",
+                        "short": "6‎’‎",
                         "shortKey": "",
-                        "long": "4:33",
+                        "long": "5:18",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -5854,7 +5855,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012112+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:20:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:21:14.923587+03:30",
             "final_complete": false
         },
         "1000013276": {
@@ -5893,7 +5894,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012388+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:20:32.863713+03:30",
+            "next_check_at": "2026-11-28T23:21:14.923587+03:30",
             "final_complete": false
         }
     },
