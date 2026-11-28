@@ -5314,6 +5314,9 @@
         ],
         "6580841": [
             "93447"
+        ],
+        "5887681": [
+            "358148"
         ]
     },
     "transfer_monitor": {
@@ -5612,7 +5615,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011516+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:29:16.554424+03:30",
+            "next_check_at": "2026-11-28T23:30:42.033506+03:30",
             "final_complete": false
         },
         "5846029": {
@@ -5646,9 +5649,9 @@
                     "ongoing": true,
                     "scoreStr": "2 - 3",
                     "liveTime": {
-                        "short": "71‎’‎",
+                        "short": "72‎’‎",
                         "shortKey": "",
-                        "long": "70:06",
+                        "long": "71:33",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5663,58 +5666,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011684+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:29:16.554424+03:30",
-            "final_complete": false
-        },
-        "5887681": {
-            "match": {
-                "id": 5887681,
-                "leagueId": 61,
-                "time": "28.11.2026 19:00",
-                "home": {
-                    "id": 1786,
-                    "score": 1,
-                    "name": "Académico Viseu"
-                },
-                "away": {
-                    "id": 9780,
-                    "score": 2,
-                    "name": "Alverca"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 3,
-                "tournamentStage": "12",
-                "status": {
-                    "utcTime": "2026-11-28T18:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "28.11.2026 19:05:05",
-                        "secondHalfStarted": "28.11.2026 20:10:46"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "1 - 2",
-                    "liveTime": {
-                        "short": "94‎’‎",
-                        "shortKey": "",
-                        "long": "93:26",
-                        "longKey": "",
-                        "maxTime": 90,
-                        "basePeriod": 90,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1795888800000,
-                "_competition_name": "Liga Portugal"
-            },
-            "tracked_player_ids": [
-                358148
-            ],
-            "discovered_at": "2026-11-28T00:00:38.011833+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:29:16.554424+03:30",
+            "next_check_at": "2026-11-28T23:30:42.033506+03:30",
             "final_complete": false
         },
         "5885601": {
@@ -5762,7 +5714,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011890+03:30",
             "finished_seen_at": "2026-11-28T22:31:17.660100+03:30",
-            "next_check_at": "2026-11-28T23:34:16.554424+03:30",
+            "next_check_at": "2026-11-28T23:35:42.033506+03:30",
             "final_complete": false
         },
         "1000020617": {
@@ -5801,7 +5753,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012003+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:29:16.554424+03:30",
+            "next_check_at": "2026-11-28T23:30:42.033506+03:30",
             "final_complete": false
         },
         "5803007": {
@@ -5835,9 +5787,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 0",
                     "liveTime": {
-                        "short": "14‎’‎",
+                        "short": "15‎’‎",
                         "shortKey": "",
-                        "long": "13:22",
+                        "long": "14:49",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -5855,7 +5807,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012112+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:29:16.554424+03:30",
+            "next_check_at": "2026-11-28T23:30:42.033506+03:30",
             "final_complete": false
         },
         "1000013276": {
@@ -5894,7 +5846,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012388+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:29:16.554424+03:30",
+            "next_check_at": "2026-11-28T23:30:42.033506+03:30",
             "final_complete": false
         }
     },
