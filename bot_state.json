@@ -5634,7 +5634,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011516+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:59:20.233199+03:30",
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
             "final_complete": false
         },
         "5885601": {
@@ -5732,7 +5732,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012003+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:59:20.233199+03:30",
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
             "final_complete": false
         },
         "5803007": {
@@ -5786,7 +5786,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012112+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:59:20.233199+03:30",
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
             "final_complete": false
         },
         "1000013276": {
@@ -5825,7 +5825,1201 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012388+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:59:20.233199+03:30",
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5795528": {
+            "match": {
+                "id": 5795528,
+                "leagueId": 47,
+                "time": "29.11.2026 13:00",
+                "home": {
+                    "id": 8668,
+                    "score": 0,
+                    "name": "Everton"
+                },
+                "away": {
+                    "id": 8650,
+                    "score": 0,
+                    "name": "Liverpool"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T12:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 13:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795953600000,
+                "_competition_name": "Premier League"
+            },
+            "tracked_player_ids": [
+                921253
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783620+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5795526": {
+            "match": {
+                "id": 5795526,
+                "leagueId": 47,
+                "time": "29.11.2026 15:05",
+                "home": {
+                    "id": 10204,
+                    "score": 0,
+                    "name": "Brighton & Hove Albion",
+                    "shortName": "Brighton"
+                },
+                "away": {
+                    "id": 10261,
+                    "score": 0,
+                    "name": "Newcastle United",
+                    "shortName": "Newcastle"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T14:05:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 15:05:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795961100000,
+                "_competition_name": "Premier League"
+            },
+            "tracked_player_ids": [
+                1280132
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783686+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5795527": {
+            "match": {
+                "id": 5795527,
+                "leagueId": 47,
+                "time": "29.11.2026 15:05",
+                "home": {
+                    "id": 9826,
+                    "score": 0,
+                    "name": "Crystal Palace"
+                },
+                "away": {
+                    "id": 8667,
+                    "score": 0,
+                    "name": "Hull City",
+                    "shortName": "Hull"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T14:05:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 15:05:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795961100000,
+                "_competition_name": "Premier League"
+            },
+            "tracked_player_ids": [
+                952095,
+                1187506
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783733+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5795529": {
+            "match": {
+                "id": 5795529,
+                "leagueId": 47,
+                "time": "29.11.2026 15:05",
+                "home": {
+                    "id": 9879,
+                    "score": 0,
+                    "name": "Fulham",
+                    "shortName": "Fulham"
+                },
+                "away": {
+                    "id": 8678,
+                    "score": 0,
+                    "name": "AFC Bournemouth",
+                    "shortName": "Bournemouth"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T14:05:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 15:05:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795961100000,
+                "_competition_name": "Premier League"
+            },
+            "tracked_player_ids": [
+                821728
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783778+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5868143": {
+            "match": {
+                "id": 5868143,
+                "leagueId": 87,
+                "time": "29.11.2026 16:15",
+                "home": {
+                    "id": 9783,
+                    "score": 0,
+                    "name": "Deportivo A Coruña"
+                },
+                "away": {
+                    "id": 8634,
+                    "score": 0,
+                    "name": "Barcelona"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-11-29T15:15:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 16:15:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795965300000,
+                "_competition_name": "LaLiga"
+            },
+            "tracked_player_ids": [
+                1384883,
+                150565,
+                493647
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783822+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5868142": {
+            "match": {
+                "id": 5868142,
+                "leagueId": 87,
+                "time": "29.11.2026 18:30",
+                "home": {
+                    "id": 9910,
+                    "score": 0,
+                    "name": "Celta Vigo"
+                },
+                "away": {
+                    "id": 10205,
+                    "score": 0,
+                    "name": "Villarreal"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-11-29T17:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 18:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795973400000,
+                "_competition_name": "LaLiga"
+            },
+            "tracked_player_ids": [
+                196169,
+                1109046,
+                1102732,
+                1311915
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783866+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5868149": {
+            "match": {
+                "id": 5868149,
+                "leagueId": 87,
+                "time": "29.11.2026 21:00",
+                "home": {
+                    "id": 8560,
+                    "score": 0,
+                    "name": "Real Sociedad"
+                },
+                "away": {
+                    "id": 8302,
+                    "score": 0,
+                    "name": "Sevilla"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-11-29T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795982400000,
+                "_competition_name": "LaLiga"
+            },
+            "tracked_player_ids": [
+                1490110
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783909+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5781821": {
+            "match": {
+                "id": 5781821,
+                "leagueId": 937276,
+                "time": "29.11.2026 12:15",
+                "home": {
+                    "id": 10217,
+                    "score": 0,
+                    "name": "ADO Den Haag"
+                },
+                "away": {
+                    "id": 9908,
+                    "score": 0,
+                    "name": "FC Utrecht"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-11-29T11:15:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 12:15:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795950900000,
+                "_competition_name": "Eredivisie"
+            },
+            "tracked_player_ids": [
+                1403694
+            ],
+            "discovered_at": "2026-11-29T00:00:36.783953+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5781817": {
+            "match": {
+                "id": 5781817,
+                "leagueId": 937276,
+                "time": "29.11.2026 14:30",
+                "home": {
+                    "id": 10235,
+                    "score": 0,
+                    "name": "Feyenoord"
+                },
+                "away": {
+                    "id": 8593,
+                    "score": 0,
+                    "name": "Ajax"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-11-29T13:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 14:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795959000000,
+                "_competition_name": "Eredivisie"
+            },
+            "tracked_player_ids": [
+                184554,
+                1789791,
+                1225450
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784006+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5803681": {
+            "match": {
+                "id": 5803681,
+                "leagueId": 937875,
+                "time": "29.11.2026 07:00",
+                "home": {
+                    "id": 8006,
+                    "score": 0,
+                    "name": "Nagoya Grampus"
+                },
+                "away": {
+                    "id": 8270,
+                    "score": 0,
+                    "name": "Avispa Fukuoka"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "17",
+                "status": {
+                    "utcTime": "2026-11-29T06:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 07:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795932000000,
+                "_competition_name": "J. League"
+            },
+            "tracked_player_ids": [
+                212470
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784054+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5888123": {
+            "match": {
+                "id": 5888123,
+                "leagueId": 185,
+                "time": "29.11.2026 12:00",
+                "home": {
+                    "id": 6547,
+                    "score": 0,
+                    "name": "Penafiel"
+                },
+                "away": {
+                    "id": 338302,
+                    "score": 0,
+                    "name": "Benfica B"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T11:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 12:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795950000000,
+                "_competition_name": "Liga Portugal 2"
+            },
+            "tracked_player_ids": [
+                772165
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784100+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5883751": {
+            "match": {
+                "id": 5883751,
+                "leagueId": 938783,
+                "time": "29.11.2026 16:00",
+                "home": {
+                    "id": 8400,
+                    "score": 0,
+                    "name": "Gimnàstic"
+                },
+                "away": {
+                    "id": 190091,
+                    "score": 0,
+                    "name": "CD Teruel"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-11-29T15:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 16:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795964400000,
+                "_competition_name": "Primera Federacion - Group 2"
+            },
+            "tracked_player_ids": [
+                545903
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784143+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5884923": {
+            "match": {
+                "id": 5884923,
+                "leagueId": 938793,
+                "time": "29.11.2026 11:30",
+                "home": {
+                    "id": 1112101,
+                    "score": 0,
+                    "name": "CF Intercity"
+                },
+                "away": {
+                    "id": 8210,
+                    "score": 0,
+                    "name": "Peña Dep. Santa Eulalia"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "13",
+                "status": {
+                    "utcTime": "2026-11-29T10:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 11:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795948200000,
+                "_competition_name": "Segunda Federacion - Group 3"
+            },
+            "tracked_player_ids": [
+                128290
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784186+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5943304": {
+            "match": {
+                "id": 5943304,
+                "leagueId": 941071,
+                "time": "29.11.2026 16:00",
+                "home": {
+                    "id": 10187,
+                    "score": 0,
+                    "name": "Atromitos"
+                },
+                "away": {
+                    "id": 10200,
+                    "score": 0,
+                    "name": "Panathinaikos"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T15:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 16:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795964400000,
+                "_competition_name": "Super League"
+            },
+            "tracked_player_ids": [
+                990996
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784228+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5943307": {
+            "match": {
+                "id": 5943307,
+                "leagueId": 941071,
+                "time": "29.11.2026 16:30",
+                "home": {
+                    "id": 7753,
+                    "score": 0,
+                    "name": "OFI Crete"
+                },
+                "away": {
+                    "id": 4493,
+                    "score": 0,
+                    "name": "Levadiakos"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T15:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 16:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795966200000,
+                "_competition_name": "Super League"
+            },
+            "tracked_player_ids": [
+                675600
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784271+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5881235": {
+            "match": {
+                "id": 5881235,
+                "leagueId": 1000005083,
+                "time": "29.11.2026 15:30",
+                "home": {
+                    "id": 8358,
+                    "score": 0,
+                    "name": "Freiburg",
+                    "shortName": "Freiburg"
+                },
+                "away": {
+                    "id": 178475,
+                    "score": 0,
+                    "name": "RB Leipzig",
+                    "shortName": "RB Leipzig"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "11",
+                "status": {
+                    "utcTime": "2026-11-29T14:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 15:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795962600000,
+                "_competition_name": "Bundesliga"
+            },
+            "tracked_player_ids": [
+                1412137
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784314+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5803005": {
+            "match": {
+                "id": 5803005,
+                "leagueId": 1000006325,
+                "time": "29.11.2026 20:45",
+                "home": {
+                    "id": 9748,
+                    "score": 0,
+                    "name": "Lyon"
+                },
+                "away": {
+                    "id": 9829,
+                    "score": 0,
+                    "name": "Monaco"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "12",
+                "status": {
+                    "utcTime": "2026-11-29T19:45:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 20:45:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795981500000,
+                "_competition_name": "Ligue 1"
+            },
+            "tracked_player_ids": [
+                1086012
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784356+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5765964": {
+            "match": {
+                "id": 5765964,
+                "leagueId": 1000007001,
+                "time": "29.11.2026 15:00",
+                "home": {
+                    "id": 206560,
+                    "score": 0,
+                    "name": "HNK Gorica"
+                },
+                "away": {
+                    "id": 10156,
+                    "score": 0,
+                    "name": "Dinamo Zagreb"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "15",
+                "status": {
+                    "utcTime": "2026-11-29T14:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 15:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795960800000,
+                "_competition_name": "HNL"
+            },
+            "tracked_player_ids": [
+                1665435,
+                1367049
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784399+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5868563": {
+            "match": {
+                "id": 5868563,
+                "leagueId": 1000007645,
+                "time": "29.11.2026 14:00",
+                "home": {
+                    "id": 7878,
+                    "score": 0,
+                    "name": "Granada"
+                },
+                "away": {
+                    "id": 357259,
+                    "score": 0,
+                    "name": "AD Ceuta FC"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "16",
+                "status": {
+                    "utcTime": "2026-11-29T13:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 14:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795957200000,
+                "_competition_name": "LaLiga2"
+            },
+            "tracked_player_ids": [
+                522234,
+                639133
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784442+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5868566": {
+            "match": {
+                "id": 5868566,
+                "leagueId": 1000007645,
+                "time": "29.11.2026 16:15",
+                "home": {
+                    "id": 8661,
+                    "score": 0,
+                    "name": "Mallorca"
+                },
+                "away": {
+                    "id": 10279,
+                    "score": 0,
+                    "name": "Castellón"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "16",
+                "status": {
+                    "utcTime": "2026-11-29T15:15:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 16:15:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795965300000,
+                "_competition_name": "LaLiga2"
+            },
+            "tracked_player_ids": [
+                1233404
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784484+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5868559": {
+            "match": {
+                "id": 5868559,
+                "leagueId": 1000007645,
+                "time": "29.11.2026 21:00",
+                "home": {
+                    "id": 9865,
+                    "score": 0,
+                    "name": "Almería"
+                },
+                "away": {
+                    "id": 9869,
+                    "score": 0,
+                    "name": "Sporting Gijón"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "16",
+                "status": {
+                    "utcTime": "2026-11-29T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795982400000,
+                "_competition_name": "LaLiga2"
+            },
+            "tracked_player_ids": [
+                902647,
+                1665439,
+                1054033
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784527+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5952309": {
+            "match": {
+                "id": 5952309,
+                "leagueId": 1000001746,
+                "time": "29.11.2026 14:00",
+                "home": {
+                    "id": 101904,
+                    "score": 0,
+                    "name": "Al-Shamal"
+                },
+                "away": {
+                    "id": 101898,
+                    "score": 0,
+                    "name": "Al-Rayyan"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "11",
+                "status": {
+                    "utcTime": "2026-11-29T13:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 14:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795957200000,
+                "_competition_name": "Qatar Stars League"
+            },
+            "tracked_player_ids": [
+                301456,
+                929834
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784570+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5952312": {
+            "match": {
+                "id": 5952312,
+                "leagueId": 1000001746,
+                "time": "29.11.2026 16:30",
+                "home": {
+                    "id": 101900,
+                    "score": 0,
+                    "name": "Qatar SC"
+                },
+                "away": {
+                    "id": 568590,
+                    "score": 0,
+                    "name": "Al-Shahaniya"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "11",
+                "status": {
+                    "utcTime": "2026-11-29T15:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 16:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795966200000,
+                "_competition_name": "Qatar Stars League"
+            },
+            "tracked_player_ids": [
+                173382,
+                1225420
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784613+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5103731": {
+            "match": {
+                "id": 5103731,
+                "leagueId": 1000001407,
+                "time": "29.11.2026 20:00",
+                "home": {
+                    "id": 9767,
+                    "score": 0,
+                    "name": "Coritiba"
+                },
+                "away": {
+                    "id": 9770,
+                    "score": 0,
+                    "name": "Flamengo"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "37",
+                "status": {
+                    "utcTime": "2026-11-29T19:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 20:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795978800000,
+                "_competition_name": "Série A"
+            },
+            "tracked_player_ids": [
+                797908
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784656+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5103732": {
+            "match": {
+                "id": 5103732,
+                "leagueId": 1000001407,
+                "time": "29.11.2026 20:00",
+                "home": {
+                    "id": 7733,
+                    "score": 0,
+                    "name": "Vitória"
+                },
+                "away": {
+                    "id": 8514,
+                    "score": 0,
+                    "name": "Santos"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "37",
+                "status": {
+                    "utcTime": "2026-11-29T19:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 20:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795978800000,
+                "_competition_name": "Série A"
+            },
+            "tracked_player_ids": [
+                19533,
+                184536,
+                654044
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784700+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5103727": {
+            "match": {
+                "id": 5103727,
+                "leagueId": 1000001407,
+                "time": "29.11.2026 22:30",
+                "home": {
+                    "id": 9808,
+                    "score": 0,
+                    "name": "Corinthians"
+                },
+                "away": {
+                    "id": 9769,
+                    "score": 0,
+                    "name": "Grêmio"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "37",
+                "status": {
+                    "utcTime": "2026-11-29T21:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 22:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795987800000,
+                "_competition_name": "Série A"
+            },
+            "tracked_player_ids": [
+                169865,
+                303824
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784742+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5103730": {
+            "match": {
+                "id": 5103730,
+                "leagueId": 1000001407,
+                "time": "29.11.2026 22:30",
+                "home": {
+                    "id": 8702,
+                    "score": 0,
+                    "name": "Internacional"
+                },
+                "away": {
+                    "id": 109705,
+                    "score": 0,
+                    "name": "RB Bragantino"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "37",
+                "status": {
+                    "utcTime": "2026-11-29T21:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 22:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795987800000,
+                "_competition_name": "Série A"
+            },
+            "tracked_player_ids": [
+                789877
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784785+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5990964": {
+            "match": {
+                "id": 5990964,
+                "leagueId": 147,
+                "time": "29.11.2026 14:30",
+                "home": {
+                    "id": 8545,
+                    "score": 0,
+                    "name": "Ravenna"
+                },
+                "away": {
+                    "id": 7856,
+                    "score": 0,
+                    "name": "Torres"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "16",
+                "status": {
+                    "utcTime": "2026-11-29T13:30:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 14:30:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795959000000,
+                "_competition_name": "Serie C - Girone B"
+            },
+            "tracked_player_ids": [
+                30743
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784831+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "5904818": {
+            "match": {
+                "id": 5904818,
+                "leagueId": 1000001862,
+                "time": "29.11.2026 17:00",
+                "home": {
+                    "id": 8695,
+                    "score": 0,
+                    "name": "Fenerbahçe"
+                },
+                "away": {
+                    "id": 281467,
+                    "score": 0,
+                    "name": "Erzurumspor FK"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "13",
+                "status": {
+                    "utcTime": "2026-11-29T16:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 17:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795968000000,
+                "_competition_name": "Süper Lig"
+            },
+            "tracked_player_ids": [
+                470834
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784874+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
+            "final_complete": false
+        },
+        "1000017794": {
+            "match": {
+                "id": 1000017794,
+                "leagueId": 1000001471,
+                "time": "29.11.2026 12:00",
+                "home": {
+                    "id": 584943,
+                    "score": 0,
+                    "name": "Sukhothai FC"
+                },
+                "away": {
+                    "id": 102231,
+                    "score": 0,
+                    "name": "Bangkok United"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "10",
+                "status": {
+                    "utcTime": "2026-11-29T11:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "29.11.2026 12:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1795950000000,
+                "_competition_name": "Thai League"
+            },
+            "tracked_player_ids": [
+                792249
+            ],
+            "discovered_at": "2026-11-29T00:00:36.784919+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-11-29T00:00:36.784963+03:30",
             "final_complete": false
         }
     },
