@@ -5607,7 +5607,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011516+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         },
         "6580841": {
@@ -5617,7 +5617,7 @@
                 "time": "28.11.2026 18:30",
                 "home": {
                     "id": 1323940,
-                    "score": 1,
+                    "score": 2,
                     "name": "Charlotte FC"
                 },
                 "away": {
@@ -5640,11 +5640,11 @@
                     "started": true,
                     "cancelled": false,
                     "ongoing": true,
-                    "scoreStr": "1 - 1",
+                    "scoreStr": "2 - 1",
                     "liveTime": {
-                        "short": "96‎’‎",
+                        "short": "97‎’‎",
                         "shortKey": "",
-                        "long": "95:22",
+                        "long": "96:26",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5659,7 +5659,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011628+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         },
         "5846029": {
@@ -5693,9 +5693,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 2",
                     "liveTime": {
-                        "short": "47‎’‎",
+                        "short": "48‎’‎",
                         "shortKey": "",
-                        "long": "46:09",
+                        "long": "47:13",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5710,7 +5710,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011684+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         },
         "5887681": {
@@ -5744,9 +5744,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 2",
                     "liveTime": {
-                        "short": "70‎’‎",
+                        "short": "71‎’‎",
                         "shortKey": "",
-                        "long": "69:29",
+                        "long": "70:33",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5761,7 +5761,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011833+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         },
         "5885601": {
@@ -5809,7 +5809,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011890+03:30",
             "finished_seen_at": "2026-11-28T22:31:17.660100+03:30",
-            "next_check_at": "2026-11-28T23:10:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:11:19.842110+03:30",
             "final_complete": false
         },
         "1000020617": {
@@ -5848,7 +5848,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012003+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         },
         "5803007": {
@@ -5891,7 +5891,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012112+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         },
         "1000013276": {
@@ -5930,7 +5930,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012388+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
+            "next_check_at": "2026-11-28T23:06:19.842110+03:30",
             "final_complete": false
         }
     },
