@@ -5306,6 +5306,9 @@
         ],
         "1000021468": [
             "732282"
+        ],
+        "5781820": [
+            "892816"
         ]
     },
     "transfer_monitor": {
@@ -5604,7 +5607,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011516+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         },
         "6580841": {
@@ -5639,9 +5642,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 1",
                     "liveTime": {
-                        "short": "95‎’‎",
+                        "short": "96‎’‎",
                         "shortKey": "",
-                        "long": "94:26",
+                        "long": "95:22",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5656,7 +5659,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011628+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         },
         "5846029": {
@@ -5690,9 +5693,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 2",
                     "liveTime": {
-                        "short": "46‎’‎",
+                        "short": "47‎’‎",
                         "shortKey": "",
-                        "long": "45:13",
+                        "long": "46:09",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5707,58 +5710,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011684+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
-            "final_complete": false
-        },
-        "5781820": {
-            "match": {
-                "id": 5781820,
-                "leagueId": 937276,
-                "time": "28.11.2026 18:45",
-                "home": {
-                    "id": 8640,
-                    "score": 4,
-                    "name": "PSV Eindhoven"
-                },
-                "away": {
-                    "id": 6433,
-                    "score": 0,
-                    "name": "Go Ahead Eagles"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 3,
-                "tournamentStage": "14",
-                "status": {
-                    "utcTime": "2026-11-28T17:45:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "28.11.2026 18:47:15",
-                        "secondHalfStarted": "28.11.2026 19:48:03"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "4 - 0",
-                    "liveTime": {
-                        "short": "92‎’‎",
-                        "shortKey": "",
-                        "long": "91:16",
-                        "longKey": "",
-                        "maxTime": 90,
-                        "basePeriod": 90,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1795887900000,
-                "_competition_name": "Eredivisie"
-            },
-            "tracked_player_ids": [
-                892816
-            ],
-            "discovered_at": "2026-11-28T00:00:38.011745+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         },
         "5887681": {
@@ -5792,9 +5744,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 2",
                     "liveTime": {
-                        "short": "69‎’‎",
+                        "short": "70‎’‎",
                         "shortKey": "",
-                        "long": "68:33",
+                        "long": "69:29",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5809,7 +5761,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011833+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         },
         "5885601": {
@@ -5857,7 +5809,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011890+03:30",
             "finished_seen_at": "2026-11-28T22:31:17.660100+03:30",
-            "next_check_at": "2026-11-28T23:09:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:10:24.656360+03:30",
             "final_complete": false
         },
         "1000020617": {
@@ -5896,7 +5848,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012003+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         },
         "5803007": {
@@ -5939,7 +5891,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012112+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         },
         "1000013276": {
@@ -5978,7 +5930,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012388+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:04:20.217039+03:30",
+            "next_check_at": "2026-11-28T23:05:24.656360+03:30",
             "final_complete": false
         }
     },
