@@ -3628,7 +3628,8 @@
             "id:14801871|assist|1114554",
             "id:14802098"
         ],
-        "5803007": []
+        "5803007": [],
+        "5868148": []
     },
     "final_posts": {
         "5991881": [
@@ -5593,17 +5594,28 @@
                     "name": "Deportivo Alavés"
                 },
                 "eliminatedTeamId": null,
-                "statusId": 1,
+                "statusId": 2,
                 "tournamentStage": "14",
                 "status": {
                     "utcTime": "2026-11-28T20:00:00.000Z",
                     "halfs": {
-                        "firstHalfStarted": "28.11.2026 21:00:00"
+                        "firstHalfStarted": "28.11.2026 21:01:26"
                     },
                     "periodLength": 45,
-                    "started": false,
+                    "finished": false,
+                    "started": true,
                     "cancelled": false,
-                    "finished": false
+                    "ongoing": true,
+                    "scoreStr": "0 - 0",
+                    "liveTime": {
+                        "short": "1‎’‎",
+                        "shortKey": "",
+                        "long": "0:52",
+                        "longKey": "",
+                        "maxTime": 45,
+                        "basePeriod": 45,
+                        "addedTime": 0
+                    }
                 },
                 "timeTS": 1795896000000,
                 "_competition_name": "LaLiga"
@@ -5615,7 +5627,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011516+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:31:17.871843+03:30",
+            "next_check_at": "2026-11-28T23:32:18.403471+03:30",
             "final_complete": false
         },
         "5846029": {
@@ -5649,9 +5661,9 @@
                     "ongoing": true,
                     "scoreStr": "2 - 3",
                     "liveTime": {
-                        "short": "73‎’‎",
+                        "short": "74‎’‎",
                         "shortKey": "",
-                        "long": "72:11",
+                        "long": "73:12",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -5666,7 +5678,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011684+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:31:17.871843+03:30",
+            "next_check_at": "2026-11-28T23:32:18.403471+03:30",
             "final_complete": false
         },
         "5885601": {
@@ -5714,7 +5726,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.011890+03:30",
             "finished_seen_at": "2026-11-28T22:31:17.660100+03:30",
-            "next_check_at": "2026-11-28T23:36:17.871843+03:30",
+            "next_check_at": "2026-11-28T23:37:18.403471+03:30",
             "final_complete": false
         },
         "1000020617": {
@@ -5753,7 +5765,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012003+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:31:17.871843+03:30",
+            "next_check_at": "2026-11-28T23:32:18.403471+03:30",
             "final_complete": false
         },
         "5803007": {
@@ -5787,9 +5799,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 0",
                     "liveTime": {
-                        "short": "16‎’‎",
+                        "short": "17‎’‎",
                         "shortKey": "",
-                        "long": "15:27",
+                        "long": "16:28",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -5807,7 +5819,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012112+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:31:17.871843+03:30",
+            "next_check_at": "2026-11-28T23:32:18.403471+03:30",
             "final_complete": false
         },
         "1000013276": {
@@ -5846,7 +5858,7 @@
             ],
             "discovered_at": "2026-11-28T00:00:38.012388+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-28T23:31:17.871843+03:30",
+            "next_check_at": "2026-11-28T23:32:18.403471+03:30",
             "final_complete": false
         }
     },
