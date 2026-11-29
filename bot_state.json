@@ -1994,7 +1994,8 @@
             "Héctor Fort|BENCH"
         ],
         "5868559": [
-            "Andrés Cuenca|STARTING XI"
+            "Andrés Cuenca|STARTING XI",
+            "Chumi|BENCH"
         ]
     },
     "match_events": {
@@ -3781,7 +3782,9 @@
             "Substitution|67|None|1322858,1102732|",
             "id:14810225"
         ],
-        "5103732": [],
+        "5103732": [
+            "id:0|assist|19533"
+        ],
         "5103731": []
     },
     "final_posts": {
@@ -5854,7 +5857,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783686+03:30",
             "finished_seen_at": "2026-11-29T19:30:52.758349+03:30",
-            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
+            "next_check_at": "2026-11-29T23:12:16.068669+03:30",
             "final_complete": false
         },
         "5795529": {
@@ -5906,7 +5909,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783778+03:30",
             "finished_seen_at": "2026-11-29T19:34:18.709351+03:30",
-            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
+            "next_check_at": "2026-11-29T23:12:16.068669+03:30",
             "final_complete": false
         },
         "5868149": {
@@ -5945,7 +5948,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783909+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         },
         "5888123": {
@@ -5993,7 +5996,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784100+03:30",
             "finished_seen_at": "2026-11-29T16:25:21.948224+03:30",
-            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
+            "next_check_at": "2026-11-29T23:12:16.068669+03:30",
             "final_complete": false
         },
         "5883751": {
@@ -6043,7 +6046,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784143+03:30",
             "finished_seen_at": "2026-11-29T20:26:18.069707+03:30",
-            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
+            "next_check_at": "2026-11-29T23:12:16.068669+03:30",
             "final_complete": false
         },
         "5884923": {
@@ -6093,7 +6096,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784186+03:30",
             "finished_seen_at": "2026-11-29T15:50:39.733910+03:30",
-            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
+            "next_check_at": "2026-11-29T23:12:16.068669+03:30",
             "final_complete": false
         },
         "5803005": {
@@ -6132,7 +6135,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784356+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         },
         "5868559": {
@@ -6173,7 +6176,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784527+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         },
         "5103731": {
@@ -6206,9 +6209,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 0",
                     "liveTime": {
-                        "short": "24‎’‎",
+                        "short": "25‎’‎",
                         "shortKey": "",
-                        "long": "23:44",
+                        "long": "24:34",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6223,7 +6226,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784656+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         },
         "5103732": {
@@ -6256,9 +6259,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 1",
                     "liveTime": {
-                        "short": "26‎’‎",
+                        "short": "27‎’‎",
                         "shortKey": "",
-                        "long": "25:16",
+                        "long": "26:06",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6275,7 +6278,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784700+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         },
         "5103727": {
@@ -6315,7 +6318,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784742+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         },
         "5103730": {
@@ -6354,7 +6357,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784785+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
+            "next_check_at": "2026-11-29T22:57:16.068669+03:30",
             "final_complete": false
         }
     },
