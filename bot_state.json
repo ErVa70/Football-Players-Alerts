@@ -5542,6 +5542,11 @@
         ],
         "5904818": [
             "470834"
+        ],
+        "5868142": [
+            "196169",
+            "1102732",
+            "1109046"
         ]
     },
     "transfer_monitor": {
@@ -5849,7 +5854,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783686+03:30",
             "finished_seen_at": "2026-11-29T19:30:52.758349+03:30",
-            "next_check_at": "2026-11-29T23:10:22.529579+03:30",
+            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
             "final_complete": false
         },
         "5795529": {
@@ -5901,61 +5906,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783778+03:30",
             "finished_seen_at": "2026-11-29T19:34:18.709351+03:30",
-            "next_check_at": "2026-11-29T23:10:22.529579+03:30",
-            "final_complete": false
-        },
-        "5868142": {
-            "match": {
-                "id": 5868142,
-                "leagueId": 87,
-                "time": "29.11.2026 18:30",
-                "home": {
-                    "id": 9910,
-                    "score": 1,
-                    "name": "Celta Vigo"
-                },
-                "away": {
-                    "id": 10205,
-                    "score": 2,
-                    "name": "Villarreal"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 3,
-                "tournamentStage": "14",
-                "status": {
-                    "utcTime": "2026-11-29T17:30:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "29.11.2026 18:31:46",
-                        "secondHalfStarted": "29.11.2026 19:35:30"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "1 - 2",
-                    "liveTime": {
-                        "short": "95‎’‎",
-                        "shortKey": "",
-                        "long": "94:42",
-                        "longKey": "",
-                        "maxTime": 90,
-                        "basePeriod": 90,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1795973400000,
-                "_competition_name": "LaLiga"
-            },
-            "tracked_player_ids": [
-                196169,
-                1102732,
-                1109046,
-                1311915
-            ],
-            "discovered_at": "2026-11-29T00:00:36.783866+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
             "final_complete": false
         },
         "5868149": {
@@ -5994,7 +5945,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783909+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         },
         "5888123": {
@@ -6042,7 +5993,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784100+03:30",
             "finished_seen_at": "2026-11-29T16:25:21.948224+03:30",
-            "next_check_at": "2026-11-29T23:10:22.529579+03:30",
+            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
             "final_complete": false
         },
         "5883751": {
@@ -6092,7 +6043,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784143+03:30",
             "finished_seen_at": "2026-11-29T20:26:18.069707+03:30",
-            "next_check_at": "2026-11-29T23:10:22.529579+03:30",
+            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
             "final_complete": false
         },
         "5884923": {
@@ -6142,7 +6093,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784186+03:30",
             "finished_seen_at": "2026-11-29T15:50:39.733910+03:30",
-            "next_check_at": "2026-11-29T23:10:22.529579+03:30",
+            "next_check_at": "2026-11-29T23:11:20.825503+03:30",
             "final_complete": false
         },
         "5803005": {
@@ -6181,7 +6132,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784356+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         },
         "5868559": {
@@ -6222,7 +6173,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784527+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         },
         "5103731": {
@@ -6255,9 +6206,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 0",
                     "liveTime": {
-                        "short": "23‎’‎",
+                        "short": "24‎’‎",
                         "shortKey": "",
-                        "long": "22:36",
+                        "long": "23:44",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6272,7 +6223,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784656+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         },
         "5103732": {
@@ -6287,7 +6238,7 @@
                 },
                 "away": {
                     "id": 8514,
-                    "score": 0,
+                    "score": 1,
                     "name": "Santos"
                 },
                 "eliminatedTeamId": null,
@@ -6303,11 +6254,11 @@
                     "started": true,
                     "cancelled": false,
                     "ongoing": true,
-                    "scoreStr": "0 - 0",
+                    "scoreStr": "0 - 1",
                     "liveTime": {
-                        "short": "25‎’‎",
+                        "short": "26‎’‎",
                         "shortKey": "",
-                        "long": "24:08",
+                        "long": "25:16",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6324,7 +6275,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784700+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         },
         "5103727": {
@@ -6364,7 +6315,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784742+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         },
         "5103730": {
@@ -6403,7 +6354,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784785+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T22:55:22.529579+03:30",
+            "next_check_at": "2026-11-29T22:56:20.825503+03:30",
             "final_complete": false
         }
     },
