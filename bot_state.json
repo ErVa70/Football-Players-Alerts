@@ -3784,7 +3784,8 @@
             "Substitution|66|None|1322858,1102732|"
         ],
         "5103732": [
-            "id:0|assist|19533"
+            "id:0|assist|19533",
+            "id:0"
         ],
         "5103731": [],
         "5803005": [],
@@ -5810,7 +5811,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783686+03:30",
             "finished_seen_at": "2026-11-29T19:30:52.758349+03:30",
-            "next_check_at": "2026-11-30T00:11:18.448257+03:30",
+            "next_check_at": "2026-11-30T00:12:16.349787+03:30",
             "final_complete": false
         },
         "5795529": {
@@ -5862,7 +5863,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783778+03:30",
             "finished_seen_at": "2026-11-29T19:34:18.709351+03:30",
-            "next_check_at": "2026-11-30T00:11:18.448257+03:30",
+            "next_check_at": "2026-11-30T00:12:16.349787+03:30",
             "final_complete": false
         },
         "5868149": {
@@ -5895,9 +5896,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 1",
                     "liveTime": {
-                        "short": "23‎’‎",
+                        "short": "24‎’‎",
                         "shortKey": "",
-                        "long": "22:21",
+                        "long": "23:25",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -5912,7 +5913,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783909+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         },
         "5888123": {
@@ -5960,7 +5961,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784100+03:30",
             "finished_seen_at": "2026-11-29T16:25:21.948224+03:30",
-            "next_check_at": "2026-11-30T00:11:18.448257+03:30",
+            "next_check_at": "2026-11-30T00:12:16.349787+03:30",
             "final_complete": false
         },
         "5883751": {
@@ -6010,7 +6011,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784143+03:30",
             "finished_seen_at": "2026-11-29T20:26:18.069707+03:30",
-            "next_check_at": "2026-11-30T00:11:18.448257+03:30",
+            "next_check_at": "2026-11-30T00:12:16.349787+03:30",
             "final_complete": false
         },
         "5884923": {
@@ -6060,7 +6061,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784186+03:30",
             "finished_seen_at": "2026-11-29T15:50:39.733910+03:30",
-            "next_check_at": "2026-11-30T00:11:18.448257+03:30",
+            "next_check_at": "2026-11-30T00:12:16.349787+03:30",
             "final_complete": false
         },
         "5803005": {
@@ -6093,9 +6094,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 1",
                     "liveTime": {
-                        "short": "41‎’‎",
+                        "short": "42‎’‎",
                         "shortKey": "",
-                        "long": "40:55",
+                        "long": "41:59",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6110,7 +6111,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784356+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         },
         "5868559": {
@@ -6143,9 +6144,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 0",
                     "liveTime": {
-                        "short": "25‎’‎",
+                        "short": "27‎’‎",
                         "shortKey": "",
-                        "long": "24:56",
+                        "long": "26:00",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6162,7 +6163,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784527+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         },
         "5103731": {
@@ -6196,9 +6197,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 1",
                     "liveTime": {
-                        "short": "59‎’‎",
+                        "short": "60‎’‎",
                         "shortKey": "",
-                        "long": "58:31",
+                        "long": "59:35",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -6213,7 +6214,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784656+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         },
         "5103732": {
@@ -6228,7 +6229,7 @@
                 },
                 "away": {
                     "id": 8514,
-                    "score": 1,
+                    "score": 2,
                     "name": "Santos"
                 },
                 "eliminatedTeamId": null,
@@ -6245,11 +6246,11 @@
                     "started": true,
                     "cancelled": false,
                     "ongoing": true,
-                    "scoreStr": "1 - 1",
+                    "scoreStr": "1 - 2",
                     "liveTime": {
-                        "short": "62‎’‎",
+                        "short": "63‎’‎",
                         "shortKey": "",
-                        "long": "61:43",
+                        "long": "62:47",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -6266,7 +6267,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784700+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         },
         "5103727": {
@@ -6306,7 +6307,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784742+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         },
         "5103730": {
@@ -6345,7 +6346,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784785+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-29T23:56:18.448257+03:30",
+            "next_check_at": "2026-11-29T23:57:16.349787+03:30",
             "final_complete": false
         }
     },
