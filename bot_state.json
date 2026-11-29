@@ -5565,6 +5565,11 @@
             "196169",
             "1102732",
             "1109046"
+        ],
+        "5103732": [
+            "19533",
+            "184536",
+            "654044"
         ]
     },
     "transfer_monitor": {
@@ -5923,7 +5928,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.783909+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5888123": {
@@ -6121,7 +6126,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784356+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5868559": {
@@ -6173,7 +6178,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784527+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5103731": {
@@ -6224,60 +6229,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784656+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
-            "final_complete": false
-        },
-        "5103732": {
-            "match": {
-                "id": 5103732,
-                "leagueId": 1000001407,
-                "time": "29.11.2026 20:00",
-                "home": {
-                    "id": 7733,
-                    "score": 1,
-                    "name": "Vitória"
-                },
-                "away": {
-                    "id": 8514,
-                    "score": 2,
-                    "name": "Santos"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 3,
-                "tournamentStage": "37",
-                "status": {
-                    "utcTime": "2026-11-29T19:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "29.11.2026 20:01:04",
-                        "secondHalfStarted": "29.11.2026 21:09:29"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "1 - 2",
-                    "liveTime": {
-                        "short": "65‎’‎",
-                        "shortKey": "",
-                        "long": "64:43",
-                        "longKey": "",
-                        "maxTime": 90,
-                        "basePeriod": 90,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1795978800000,
-                "_competition_name": "Série A"
-            },
-            "tracked_player_ids": [
-                19533,
-                184536,
-                654044
-            ],
-            "discovered_at": "2026-11-29T00:00:36.784700+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5103727": {
@@ -6317,7 +6269,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784742+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5103730": {
@@ -6356,7 +6308,7 @@
             ],
             "discovered_at": "2026-11-29T00:00:36.784785+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5749765": {
@@ -6395,7 +6347,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955218+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5749761": {
@@ -6434,7 +6386,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955285+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "6628833": {
@@ -6473,7 +6425,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5887688": {
@@ -6512,7 +6464,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955357+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5887683": {
@@ -6552,7 +6504,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955391+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5909224": {
@@ -6591,7 +6543,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955424+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5868567": {
@@ -6630,7 +6582,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955458+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6669,7 +6621,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955491+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T00:31:16.284675+03:30",
+            "next_check_at": "2026-11-30T00:32:19.854262+03:30",
             "final_complete": false
         }
     },
