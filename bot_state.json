@@ -6088,9 +6088,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 2",
                     "liveTime": {
-                        "short": "45‎’‎",
+                        "short": "46‎’‎",
                         "shortKey": "",
-                        "long": "44:39",
+                        "long": "45:43",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6105,7 +6105,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955218+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         },
         "5749761": {
@@ -6144,7 +6144,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955285+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         },
         "6628833": {
@@ -6183,7 +6183,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         },
         "5887688": {
@@ -6222,7 +6222,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955357+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         },
         "5887683": {
@@ -6262,7 +6262,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955391+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         },
         "5868567": {
@@ -6301,7 +6301,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955458+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6316,7 +6316,7 @@
                 },
                 "away": {
                     "id": 8637,
-                    "score": 0,
+                    "score": 1,
                     "name": "Galatasaray"
                 },
                 "eliminatedTeamId": null,
@@ -6332,11 +6332,11 @@
                     "started": true,
                     "cancelled": false,
                     "ongoing": true,
-                    "scoreStr": "0 - 0",
+                    "scoreStr": "0 - 1",
                     "liveTime": {
-                        "short": "17‎’‎",
+                        "short": "18‎’‎",
                         "shortKey": "",
-                        "long": "16:06",
+                        "long": "17:10",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6351,7 +6351,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955491+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T21:47:18.087050+03:30",
+            "next_check_at": "2026-11-30T21:48:18.934273+03:30",
             "final_complete": false
         }
     },
