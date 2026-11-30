@@ -5622,7 +5622,10 @@
         "5103727": [
             "303824"
         ],
-        "5909224": []
+        "5909224": [],
+        "5749765": [
+            "579747"
+        ]
     },
     "transfer_monitor": {
         "initialized": true,
@@ -6072,57 +6075,6 @@
             "next_check_at": "2026-11-30T23:24:19.144488+03:30",
             "final_complete": false
         },
-        "5749765": {
-            "match": {
-                "id": 5749765,
-                "leagueId": 55,
-                "time": "30.11.2026 18:30",
-                "home": {
-                    "id": 9888,
-                    "score": 1,
-                    "name": "Lecce"
-                },
-                "away": {
-                    "id": 8524,
-                    "score": 2,
-                    "name": "Atalanta"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 3,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-11-30T17:30:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "30.11.2026 18:32:35",
-                        "secondHalfStarted": "30.11.2026 19:36:34"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "1 - 2",
-                    "liveTime": {
-                        "short": "102‎’‎",
-                        "shortKey": "",
-                        "long": "101:38",
-                        "longKey": "",
-                        "maxTime": 90,
-                        "basePeriod": 90,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1796059800000,
-                "_competition_name": "Serie A"
-            },
-            "tracked_player_ids": [
-                579747
-            ],
-            "discovered_at": "2026-11-30T00:00:45.955218+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
-            "final_complete": false
-        },
         "5749761": {
             "match": {
                 "id": 5749761,
@@ -6159,7 +6111,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955285+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
+            "next_check_at": "2026-11-30T23:04:21.288373+03:30",
             "final_complete": false
         },
         "6628833": {
@@ -6198,7 +6150,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
+            "next_check_at": "2026-11-30T23:04:21.288373+03:30",
             "final_complete": false
         },
         "5887688": {
@@ -6237,7 +6189,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955357+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
+            "next_check_at": "2026-11-30T23:04:21.288373+03:30",
             "final_complete": false
         },
         "5887683": {
@@ -6277,7 +6229,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955391+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
+            "next_check_at": "2026-11-30T23:04:21.288373+03:30",
             "final_complete": false
         },
         "5868567": {
@@ -6310,9 +6262,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 0",
                     "liveTime": {
-                        "short": "2‎’‎",
+                        "short": "4‎’‎",
                         "shortKey": "",
-                        "long": "1:58",
+                        "long": "3:07",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6327,7 +6279,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955458+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
+            "next_check_at": "2026-11-30T23:04:21.288373+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6361,9 +6313,9 @@
                     "ongoing": true,
                     "scoreStr": "1 - 1",
                     "liveTime": {
-                        "short": "74‎’‎",
+                        "short": "75‎’‎",
                         "shortKey": "",
-                        "long": "73:49",
+                        "long": "74:58",
                         "longKey": "",
                         "maxTime": 90,
                         "basePeriod": 90,
@@ -6378,7 +6330,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955491+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:03:18.355391+03:30",
+            "next_check_at": "2026-11-30T23:04:21.288373+03:30",
             "final_complete": false
         }
     },
