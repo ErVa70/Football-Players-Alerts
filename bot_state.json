@@ -5646,6 +5646,9 @@
         "5749761": [],
         "5887688": [
             "488412"
+        ],
+        "5887683": [
+            "1159237"
         ]
     },
     "transfer_monitor": {
@@ -6132,58 +6135,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
-            "final_complete": false
-        },
-        "5887683": {
-            "match": {
-                "id": 5887683,
-                "leagueId": 61,
-                "time": "30.11.2026 21:15",
-                "home": {
-                    "id": 212821,
-                    "score": 0,
-                    "name": "Casa Pia AC"
-                },
-                "away": {
-                    "id": 10264,
-                    "score": 0,
-                    "name": "Braga"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 2,
-                "tournamentStage": "12",
-                "status": {
-                    "utcTime": "2026-11-30T20:15:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "30.11.2026 21:15:11"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "0 - 0",
-                    "liveTime": {
-                        "short": "15‎’‎",
-                        "shortKey": "",
-                        "long": "14:14",
-                        "longKey": "",
-                        "maxTime": 45,
-                        "basePeriod": 45,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1796069700000,
-                "_competition_name": "Liga Portugal"
-            },
-            "tracked_player_ids": [
-                1159237,
-                1777474
-            ],
-            "discovered_at": "2026-11-30T00:00:45.955391+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
+            "next_check_at": "2026-12-01T01:46:20.640014+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6271,7 +6223,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588052+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
+            "next_check_at": "2026-12-01T01:46:20.640014+03:30",
             "final_complete": false
         },
         "1000024661": {
@@ -6311,7 +6263,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588107+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
+            "next_check_at": "2026-12-01T01:46:20.640014+03:30",
             "final_complete": false
         },
         "1000024666": {
@@ -6353,7 +6305,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588142+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
+            "next_check_at": "2026-12-01T01:46:20.640014+03:30",
             "final_complete": false
         },
         "1000024639": {
@@ -6392,7 +6344,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588176+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
+            "next_check_at": "2026-12-01T01:46:20.640014+03:30",
             "final_complete": false
         },
         "1000024647": {
@@ -6432,7 +6384,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588209+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:45:28.248077+03:30",
+            "next_check_at": "2026-12-01T01:46:20.640014+03:30",
             "final_complete": false
         }
     },
