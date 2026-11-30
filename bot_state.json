@@ -6110,9 +6110,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 1",
                     "liveTime": {
-                        "short": "37‎’‎",
+                        "short": "38‎’‎",
                         "shortKey": "",
-                        "long": "36:26",
+                        "long": "37:23",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6127,7 +6127,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955285+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:52:19.264883+03:30",
+            "next_check_at": "2026-11-30T23:53:19.722493+03:30",
             "final_complete": false
         },
         "6628833": {
@@ -6166,7 +6166,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:52:19.264883+03:30",
+            "next_check_at": "2026-11-30T23:53:19.722493+03:30",
             "final_complete": false
         },
         "5887688": {
@@ -6176,7 +6176,7 @@
                 "time": "30.11.2026 21:15",
                 "home": {
                     "id": 9772,
-                    "score": 0,
+                    "score": 1,
                     "name": "Benfica"
                 },
                 "away": {
@@ -6197,11 +6197,11 @@
                     "started": true,
                     "cancelled": false,
                     "ongoing": true,
-                    "scoreStr": "0 - 0",
+                    "scoreStr": "1 - 0",
                     "liveTime": {
-                        "short": "7‎’‎",
+                        "short": "8‎’‎",
                         "shortKey": "",
-                        "long": "6:28",
+                        "long": "7:25",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6216,7 +6216,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955357+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:52:19.264883+03:30",
+            "next_check_at": "2026-11-30T23:53:19.722493+03:30",
             "final_complete": false
         },
         "5887683": {
@@ -6249,9 +6249,9 @@
                     "ongoing": true,
                     "scoreStr": "0 - 0",
                     "liveTime": {
-                        "short": "8‎’‎",
+                        "short": "9‎’‎",
                         "shortKey": "",
-                        "long": "7:04",
+                        "long": "8:01",
                         "longKey": "",
                         "maxTime": 45,
                         "basePeriod": 45,
@@ -6267,7 +6267,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955391+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:52:19.264883+03:30",
+            "next_check_at": "2026-11-30T23:53:19.722493+03:30",
             "final_complete": false
         },
         "5868567": {
@@ -6317,7 +6317,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955458+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T23:52:19.264883+03:30",
+            "next_check_at": "2026-11-30T23:53:19.722493+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6365,7 +6365,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955491+03:30",
             "finished_seen_at": "2026-11-30T23:27:23.194647+03:30",
-            "next_check_at": "2026-11-30T23:57:19.264883+03:30",
+            "next_check_at": "2026-11-30T23:58:19.722493+03:30",
             "final_complete": false
         }
     },
