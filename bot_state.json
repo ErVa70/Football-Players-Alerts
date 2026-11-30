@@ -5643,7 +5643,10 @@
         "5868567": [
             "1321603"
         ],
-        "5749761": []
+        "5749761": [],
+        "5887688": [
+            "488412"
+        ]
     },
     "transfer_monitor": {
         "initialized": true,
@@ -6129,57 +6132,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
-            "final_complete": false
-        },
-        "5887688": {
-            "match": {
-                "id": 5887688,
-                "leagueId": 61,
-                "time": "30.11.2026 21:15",
-                "home": {
-                    "id": 9772,
-                    "score": 1,
-                    "name": "Benfica"
-                },
-                "away": {
-                    "id": 1634,
-                    "score": 0,
-                    "name": "Famalicão"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 2,
-                "tournamentStage": "12",
-                "status": {
-                    "utcTime": "2026-11-30T20:15:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "30.11.2026 21:15:47"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "1 - 0",
-                    "liveTime": {
-                        "short": "14‎’‎",
-                        "shortKey": "",
-                        "long": "13:38",
-                        "longKey": "",
-                        "maxTime": 45,
-                        "basePeriod": 45,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1796069700000,
-                "_competition_name": "Liga Portugal"
-            },
-            "tracked_player_ids": [
-                488412
-            ],
-            "discovered_at": "2026-11-30T00:00:45.955357+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         },
         "5887683": {
@@ -6230,7 +6183,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955391+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6318,7 +6271,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588052+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         },
         "1000024661": {
@@ -6358,7 +6311,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588107+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         },
         "1000024666": {
@@ -6400,7 +6353,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588142+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         },
         "1000024639": {
@@ -6439,7 +6392,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588176+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         },
         "1000024647": {
@@ -6479,7 +6432,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588209+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T01:36:21.906701+03:30",
+            "next_check_at": "2026-12-01T01:37:19.788280+03:30",
             "final_complete": false
         }
     },
