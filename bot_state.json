@@ -5763,54 +5763,6 @@
         ]
     },
     "monitored_matches": {
-        "5885601": {
-            "match": {
-                "id": 5885601,
-                "leagueId": 938796,
-                "time": "28.11.2026 18:00",
-                "home": {
-                    "id": 8388,
-                    "score": 2,
-                    "name": "Numancia"
-                },
-                "away": {
-                    "id": 190118,
-                    "score": 1,
-                    "name": "Albacete B"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 6,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-11-28T17:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "28.11.2026 18:09:11",
-                        "secondHalfStarted": "28.11.2026 19:04:26"
-                    },
-                    "periodLength": 45,
-                    "finished": true,
-                    "started": true,
-                    "cancelled": false,
-                    "awarded": false,
-                    "scoreStr": "2 - 1",
-                    "reason": {
-                        "short": "FT",
-                        "shortKey": "fulltime_short",
-                        "long": "Full-Time",
-                        "longKey": "finished"
-                    }
-                },
-                "timeTS": 1795885200000,
-                "_competition_name": "Segunda Federacion - Group 5"
-            },
-            "tracked_player_ids": [
-                603463
-            ],
-            "discovered_at": "2026-11-28T00:00:38.011890+03:30",
-            "finished_seen_at": "2026-11-28T22:31:17.660100+03:30",
-            "next_check_at": "2026-11-30T21:23:17.303977+03:30",
-            "final_complete": false
-        },
         "5795526": {
             "match": {
                 "id": 5795526,
@@ -6136,7 +6088,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955218+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "5749761": {
@@ -6175,7 +6127,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955285+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "6628833": {
@@ -6214,7 +6166,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "5887688": {
@@ -6253,7 +6205,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955357+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "5887683": {
@@ -6293,7 +6245,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955391+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "5909224": {
@@ -6343,7 +6295,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955424+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "5868567": {
@@ -6382,7 +6334,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955458+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6421,7 +6373,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955491+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-11-30T20:29:19.519299+03:30",
+            "next_check_at": "2026-11-30T20:30:47.167180+03:30",
             "final_complete": false
         }
     },
