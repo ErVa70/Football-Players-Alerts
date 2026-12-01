@@ -6116,17 +6116,28 @@
                     "name": "Juventud de las Piedras"
                 },
                 "eliminatedTeamId": null,
-                "statusId": 1,
+                "statusId": 2,
                 "tournamentStage": "1/2",
                 "status": {
                     "utcTime": "2026-11-30T23:30:00.000Z",
                     "halfs": {
-                        "firstHalfStarted": "01.12.2026 00:30:00"
+                        "firstHalfStarted": "01.12.2026 00:33:29"
                     },
                     "periodLength": 45,
-                    "started": false,
+                    "finished": false,
+                    "started": true,
                     "cancelled": false,
-                    "finished": false
+                    "ongoing": true,
+                    "scoreStr": "0 - 0",
+                    "liveTime": {
+                        "short": "28‎’‎",
+                        "shortKey": "",
+                        "long": "27:16",
+                        "longKey": "",
+                        "maxTime": 45,
+                        "basePeriod": 45,
+                        "addedTime": 0
+                    }
                 },
                 "timeTS": 1796081400000,
                 "_competition_name": "Cup"
@@ -6136,7 +6147,7 @@
             ],
             "discovered_at": "2026-11-30T00:00:45.955322+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T03:29:15.144560+03:30",
+            "next_check_at": "2026-12-01T03:30:45.671874+03:30",
             "final_complete": false
         },
         "5904819": {
@@ -6224,7 +6235,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588052+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T03:29:15.144560+03:30",
+            "next_check_at": "2026-12-01T03:30:45.671874+03:30",
             "final_complete": false
         },
         "1000024661": {
@@ -6264,7 +6275,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588107+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T03:29:15.144560+03:30",
+            "next_check_at": "2026-12-01T03:30:45.671874+03:30",
             "final_complete": false
         },
         "1000024666": {
@@ -6306,7 +6317,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588142+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T03:29:15.144560+03:30",
+            "next_check_at": "2026-12-01T03:30:45.671874+03:30",
             "final_complete": false
         },
         "1000024639": {
@@ -6345,7 +6356,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588176+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T03:29:15.144560+03:30",
+            "next_check_at": "2026-12-01T03:30:45.671874+03:30",
             "final_complete": false
         },
         "1000024647": {
@@ -6385,7 +6396,7 @@
             ],
             "discovered_at": "2026-12-01T00:00:36.588209+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T03:29:15.144560+03:30",
+            "next_check_at": "2026-12-01T03:30:45.671874+03:30",
             "final_complete": false
         }
     },
