@@ -64,7 +64,8 @@
         "2026-11-28T10:00:00+03:30",
         "2026-11-29T10:00:00+03:30",
         "2026-11-30T10:00:00+03:30",
-        "2026-12-01T10:00:00+03:30"
+        "2026-12-01T10:00:00+03:30",
+        "2026-12-07T10:00:00+03:30"
     ],
     "lineup_notifications": {
         "5071387": [
@@ -5813,154 +5814,172 @@
         ]
     },
     "monitored_matches": {
-        "6628833": {
+        "5749779": {
             "match": {
-                "id": 6628833,
-                "leagueId": 10342,
-                "time": "01.12.2026 00:30",
+                "id": 5749779,
+                "leagueId": 55,
+                "time": "07.12.2026 18:30",
                 "home": {
-                    "id": 8562,
-                    "score": 1,
-                    "name": "Danubio"
-                },
-                "away": {
-                    "id": 9883,
-                    "score": 3,
-                    "name": "Juventud de las Piedras"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 3,
-                "tournamentStage": "1/2",
-                "status": {
-                    "utcTime": "2026-11-30T23:30:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "01.12.2026 00:33:29",
-                        "secondHalfStarted": "01.12.2026 01:35:54"
-                    },
-                    "periodLength": 45,
-                    "finished": false,
-                    "started": true,
-                    "cancelled": false,
-                    "ongoing": true,
-                    "scoreStr": "1 - 3",
-                    "liveTime": {
-                        "short": "91‎’‎",
-                        "shortKey": "",
-                        "long": "90:19",
-                        "longKey": "",
-                        "maxTime": 90,
-                        "basePeriod": 90,
-                        "addedTime": 0
-                    }
-                },
-                "timeTS": 1796081400000,
-                "_competition_name": "Cup"
-            },
-            "tracked_player_ids": [
-                96616
-            ],
-            "discovered_at": "2026-11-30T00:00:45.955322+03:30",
-            "finished_seen_at": "2026-12-01T04:52:18.706554+03:30",
-            "next_check_at": "2026-12-01T12:39:18.692073+03:30",
-            "final_complete": false
-        },
-        "5904819": {
-            "match": {
-                "id": 5904819,
-                "leagueId": 1000001862,
-                "time": "30.11.2026 19:00",
-                "home": {
-                    "id": 10188,
-                    "score": 1,
-                    "name": "Beşiktaş"
-                },
-                "away": {
-                    "id": 8637,
-                    "score": 1,
-                    "name": "Galatasaray"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 6,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-11-30T18:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "30.11.2026 19:01:08",
-                        "secondHalfStarted": "30.11.2026 20:04:23"
-                    },
-                    "periodLength": 45,
-                    "finished": true,
-                    "started": true,
-                    "cancelled": false,
-                    "awarded": false,
-                    "scoreStr": "1 - 1",
-                    "reason": {
-                        "short": "FT",
-                        "shortKey": "fulltime_short",
-                        "long": "Full-Time",
-                        "longKey": "finished"
-                    }
-                },
-                "timeTS": 1796061600000,
-                "_competition_name": "Süper Lig"
-            },
-            "tracked_player_ids": [
-                178818
-            ],
-            "discovered_at": "2026-11-30T00:00:45.955491+03:30",
-            "finished_seen_at": "2026-11-30T23:27:23.194647+03:30",
-            "next_check_at": "2026-12-01T13:30:55.730551+03:30",
-            "final_complete": false
-        },
-        "1000024657": {
-            "match": {
-                "id": 1000024657,
-                "leagueId": 1000005303,
-                "time": "01.12.2026 19:30",
-                "home": {
-                    "id": 96925,
+                    "id": 7881,
                     "score": 0,
-                    "name": "SD Huesca"
+                    "name": "Venezia"
                 },
                 "away": {
-                    "id": 7732,
+                    "id": 7943,
                     "score": 0,
-                    "name": "Girona"
+                    "name": "Sassuolo"
                 },
                 "eliminatedTeamId": null,
                 "statusId": 1,
-                "tournamentStage": "2nd Round",
+                "tournamentStage": "14",
                 "status": {
-                    "utcTime": "2026-12-01T18:30:00.000Z",
+                    "utcTime": "2026-12-07T17:30:00.000Z",
                     "halfs": {
-                        "firstHalfStarted": "01.12.2026 19:30:00"
+                        "firstHalfStarted": "07.12.2026 18:30:00"
                     },
                     "periodLength": 45,
                     "started": false,
                     "cancelled": false,
                     "finished": false
                 },
-                "timeTS": 1796149800000,
-                "_competition_name": "Copa del Rey - 2nd Round"
+                "timeTS": 1796664600000,
+                "_competition_name": "Serie A"
             },
             "tracked_player_ids": [
-                748380,
-                873297
+                1665438
             ],
-            "discovered_at": "2026-12-01T00:00:36.588052+03:30",
+            "discovered_at": "2026-12-07T18:23:16.270977+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T12:36:18.911867+03:30",
+            "next_check_at": "2026-12-07T18:23:16.270977+03:30",
             "final_complete": false
         },
-        "1000024661": {
+        "5749772": {
             "match": {
-                "id": 1000024661,
-                "leagueId": 1000005303,
-                "time": "01.12.2026 20:00",
+                "id": 5749772,
+                "leagueId": 55,
+                "time": "07.12.2026 20:45",
                 "home": {
-                    "id": 8393,
+                    "id": 8535,
                     "score": 0,
-                    "name": "Albacete"
+                    "name": "Fiorentina"
+                },
+                "away": {
+                    "id": 8529,
+                    "score": 0,
+                    "name": "Cagliari"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "14",
+                "status": {
+                    "utcTime": "2026-12-07T19:45:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "07.12.2026 20:45:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796672700000,
+                "_competition_name": "Serie A"
+            },
+            "tracked_player_ids": [
+                496042
+            ],
+            "discovered_at": "2026-12-07T18:23:16.271054+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-07T18:23:16.271054+03:30",
+            "final_complete": false
+        },
+        "6050105": {
+            "match": {
+                "id": 6050105,
+                "leagueId": 943983,
+                "time": "07.12.2026 17:00",
+                "home": {
+                    "id": 101919,
+                    "score": 0,
+                    "name": "Al Qadsiah"
+                },
+                "away": {
+                    "id": 101904,
+                    "score": 0,
+                    "name": "Al-Shamal"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-07T16:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "07.12.2026 17:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796659200000,
+                "_competition_name": "AFC Champions League Elite West"
+            },
+            "tracked_player_ids": [
+                301456,
+                929834
+            ],
+            "discovered_at": "2026-12-07T18:23:16.271105+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-07T18:23:16.271105+03:30",
+            "final_complete": false
+        },
+        "5887690": {
+            "match": {
+                "id": 5887690,
+                "leagueId": 61,
+                "time": "07.12.2026 21:15",
+                "home": {
+                    "id": 9780,
+                    "score": 0,
+                    "name": "Alverca"
+                },
+                "away": {
+                    "id": 8348,
+                    "score": 0,
+                    "name": "Moreirense"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "13",
+                "status": {
+                    "utcTime": "2026-12-07T20:15:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "07.12.2026 21:15:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796674500000,
+                "_competition_name": "Liga Portugal"
+            },
+            "tracked_player_ids": [
+                358148
+            ],
+            "discovered_at": "2026-12-07T18:23:16.271153+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-07T18:23:16.271153+03:30",
+            "final_complete": false
+        },
+        "5868574": {
+            "match": {
+                "id": 5868574,
+                "leagueId": 1000007645,
+                "time": "07.12.2026 18:30",
+                "home": {
+                    "id": 7869,
+                    "score": 0,
+                    "name": "Córdoba"
                 },
                 "away": {
                     "id": 8306,
@@ -5969,786 +5988,26 @@
                 },
                 "eliminatedTeamId": null,
                 "statusId": 1,
-                "tournamentStage": "2nd Round",
+                "tournamentStage": "17",
                 "status": {
-                    "utcTime": "2026-12-01T19:00:00.000Z",
+                    "utcTime": "2026-12-07T17:30:00.000Z",
                     "halfs": {
-                        "firstHalfStarted": "01.12.2026 20:00:00"
+                        "firstHalfStarted": "07.12.2026 18:30:00"
                     },
                     "periodLength": 45,
                     "started": false,
                     "cancelled": false,
                     "finished": false
                 },
-                "timeTS": 1796151600000,
-                "_competition_name": "Copa del Rey - 2nd Round"
+                "timeTS": 1796664600000,
+                "_competition_name": "LaLiga2"
             },
             "tracked_player_ids": [
-                477615,
-                522579
+                477615
             ],
-            "discovered_at": "2026-12-01T00:00:36.588107+03:30",
+            "discovered_at": "2026-12-07T18:23:16.271200+03:30",
             "finished_seen_at": null,
-            "next_check_at": "2026-12-01T12:36:18.911867+03:30",
-            "final_complete": false
-        },
-        "1000024666": {
-            "match": {
-                "id": 1000024666,
-                "leagueId": 1000005303,
-                "time": "01.12.2026 21:00",
-                "home": {
-                    "id": 1686598,
-                    "score": 0,
-                    "name": "CD Extremadura"
-                },
-                "away": {
-                    "id": 8603,
-                    "score": 0,
-                    "name": "Real Betis"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-01T20:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "01.12.2026 21:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796155200000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                195305,
-                427438,
-                743192,
-                1209399
-            ],
-            "discovered_at": "2026-12-01T00:00:36.588142+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-01T12:36:18.911867+03:30",
-            "final_complete": false
-        },
-        "1000024639": {
-            "match": {
-                "id": 1000024639,
-                "leagueId": 1000005303,
-                "time": "01.12.2026 21:00",
-                "home": {
-                    "id": 8388,
-                    "score": 0,
-                    "name": "Numancia"
-                },
-                "away": {
-                    "id": 8315,
-                    "score": 0,
-                    "name": "Athletic Club"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-01T20:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "01.12.2026 21:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796155200000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                603463
-            ],
-            "discovered_at": "2026-12-01T00:00:36.588176+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-01T12:36:18.911867+03:30",
-            "final_complete": false
-        },
-        "1000024647": {
-            "match": {
-                "id": 1000024647,
-                "leagueId": 1000005303,
-                "time": "01.12.2026 21:00",
-                "home": {
-                    "id": 8356,
-                    "score": 0,
-                    "name": "RS Gimnástica"
-                },
-                "away": {
-                    "id": 9866,
-                    "score": 0,
-                    "name": "Deportivo Alavés"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-01T20:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "01.12.2026 21:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796155200000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                282281,
-                637756
-            ],
-            "discovered_at": "2026-12-01T00:00:36.588209+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-01T12:36:18.911867+03:30",
-            "final_complete": false
-        },
-        "5795538": {
-            "match": {
-                "id": 5795538,
-                "leagueId": 47,
-                "time": "02.12.2026 20:30",
-                "home": {
-                    "id": 8455,
-                    "score": 0,
-                    "name": "Chelsea"
-                },
-                "away": {
-                    "id": 9826,
-                    "score": 0,
-                    "name": "Crystal Palace"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-12-02T19:30:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 20:30:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796239800000,
-                "_competition_name": "Premier League"
-            },
-            "tracked_player_ids": [
-                952095,
-                1187506
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632262+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632262+03:30",
-            "final_complete": false
-        },
-        "5795541": {
-            "match": {
-                "id": 5795541,
-                "leagueId": 47,
-                "time": "02.12.2026 20:30",
-                "home": {
-                    "id": 8650,
-                    "score": 0,
-                    "name": "Liverpool"
-                },
-                "away": {
-                    "id": 8472,
-                    "score": 0,
-                    "name": "Sunderland"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-12-02T19:30:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 20:30:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796239800000,
-                "_competition_name": "Premier League"
-            },
-            "tracked_player_ids": [
-                921253
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632329+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632329+03:30",
-            "final_complete": false
-        },
-        "5795543": {
-            "match": {
-                "id": 5795543,
-                "leagueId": 47,
-                "time": "02.12.2026 21:15",
-                "home": {
-                    "id": 10261,
-                    "score": 0,
-                    "name": "Newcastle United",
-                    "shortName": "Newcastle"
-                },
-                "away": {
-                    "id": 10260,
-                    "score": 0,
-                    "name": "Manchester United",
-                    "shortName": "Man United"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-12-02T20:15:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 21:15:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796242500000,
-                "_competition_name": "Premier League"
-            },
-            "tracked_player_ids": [
-                1280132,
-                696365
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632386+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632386+03:30",
-            "final_complete": false
-        },
-        "5868239": {
-            "match": {
-                "id": 5868239,
-                "leagueId": 87,
-                "time": "02.12.2026 19:00",
-                "home": {
-                    "id": 8560,
-                    "score": 0,
-                    "name": "Real Sociedad"
-                },
-                "away": {
-                    "id": 8633,
-                    "score": 0,
-                    "name": "Real Madrid"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "23",
-                "status": {
-                    "utcTime": "2026-12-02T18:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 19:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796234400000,
-                "_competition_name": "LaLiga"
-            },
-            "tracked_player_ids": [
-                1490110,
-                873289
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632438+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632438+03:30",
-            "final_complete": false
-        },
-        "6806759": {
-            "match": {
-                "id": 6806759,
-                "leagueId": 946196,
-                "time": "02.12.2026 23:00",
-                "home": {
-                    "id": 6296,
-                    "score": 0,
-                    "name": "O'Higgins"
-                },
-                "away": {
-                    "id": 7815,
-                    "score": 0,
-                    "name": "Colo Colo"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "1/2",
-                "status": {
-                    "utcTime": "2026-12-02T22:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 23:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796248800000,
-                "_competition_name": "Cup"
-            },
-            "tracked_player_ids": [
-                49939
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632489+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632489+03:30",
-            "final_complete": false
-        },
-        "6106095": {
-            "match": {
-                "id": 6106095,
-                "leagueId": 944879,
-                "time": "02.12.2026 18:00",
-                "home": {
-                    "id": 8239,
-                    "score": 0,
-                    "name": "Aris Thessaloniki"
-                },
-                "away": {
-                    "id": 104814,
-                    "score": 0,
-                    "name": "Panserraikos FC"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "5",
-                "status": {
-                    "utcTime": "2026-12-02T17:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 18:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796230800000,
-                "_competition_name": "Cup Group Stage"
-            },
-            "tracked_player_ids": [
-                643674
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632539+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632539+03:30",
-            "final_complete": false
-        },
-        "6106100": {
-            "match": {
-                "id": 6106100,
-                "leagueId": 944879,
-                "time": "02.12.2026 18:00",
-                "home": {
-                    "id": 7753,
-                    "score": 0,
-                    "name": "OFI Crete"
-                },
-                "away": {
-                    "id": 885256,
-                    "score": 0,
-                    "name": "NFC Volos"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "5",
-                "status": {
-                    "utcTime": "2026-12-02T17:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 18:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796230800000,
-                "_competition_name": "Cup Group Stage"
-            },
-            "tracked_player_ids": [
-                675600
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632591+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632591+03:30",
-            "final_complete": false
-        },
-        "6106101": {
-            "match": {
-                "id": 6106101,
-                "leagueId": 944879,
-                "time": "02.12.2026 18:00",
-                "home": {
-                    "id": 8638,
-                    "score": 0,
-                    "name": "Olympiacos"
-                },
-                "away": {
-                    "id": 10200,
-                    "score": 0,
-                    "name": "Panathinaikos"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "5",
-                "status": {
-                    "utcTime": "2026-12-02T17:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 18:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796230800000,
-                "_competition_name": "Cup Group Stage"
-            },
-            "tracked_player_ids": [
-                990996
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632642+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632642+03:30",
-            "final_complete": false
-        },
-        "6545818": {
-            "match": {
-                "id": 6545818,
-                "leagueId": 936417,
-                "time": "02.12.2026 18:00",
-                "home": {
-                    "id": 8178,
-                    "score": 0,
-                    "name": "Bayer Leverkusen",
-                    "shortName": "Leverkusen"
-                },
-                "away": {
-                    "id": 178475,
-                    "score": 0,
-                    "name": "RB Leipzig",
-                    "shortName": "RB Leipzig"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "1/8",
-                "status": {
-                    "utcTime": "2026-12-02T17:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 18:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796230800000,
-                "_competition_name": "DFB Pokal"
-            },
-            "tracked_player_ids": [
-                1412137
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632694+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632694+03:30",
-            "final_complete": false
-        },
-        "1000024645": {
-            "match": {
-                "id": 1000024645,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 19:00",
-                "home": {
-                    "id": 4701,
-                    "score": 0,
-                    "name": "Portugalete"
-                },
-                "away": {
-                    "id": 9783,
-                    "score": 0,
-                    "name": "Deportivo A Coruña"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T18:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 19:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796234400000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                1384883,
-                150565,
-                493647
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632746+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632746+03:30",
-            "final_complete": false
-        },
-        "1000024648": {
-            "match": {
-                "id": 1000024648,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 19:00",
-                "home": {
-                    "id": 8229,
-                    "score": 0,
-                    "name": "Sant Andreu"
-                },
-                "away": {
-                    "id": 8372,
-                    "score": 0,
-                    "name": "Eibar"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T18:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 19:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796234400000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                1327733
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632797+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632797+03:30",
-            "final_complete": false
-        },
-        "1000024660": {
-            "match": {
-                "id": 1000024660,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 20:00",
-                "home": {
-                    "id": 9865,
-                    "score": 0,
-                    "name": "Almería"
-                },
-                "away": {
-                    "id": 7878,
-                    "score": 0,
-                    "name": "Granada"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T19:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 20:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796238000000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                902647,
-                522234,
-                639133
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632848+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632848+03:30",
-            "final_complete": false
-        },
-        "1000024656": {
-            "match": {
-                "id": 1000024656,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 20:00",
-                "home": {
-                    "id": 4033,
-                    "score": 0,
-                    "name": "Sabadell"
-                },
-                "away": {
-                    "id": 9869,
-                    "score": 0,
-                    "name": "Sporting Gijón"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T19:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 20:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796238000000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                1665439,
-                1054033
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632941+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632941+03:30",
-            "final_complete": false
-        },
-        "1000024640": {
-            "match": {
-                "id": 1000024640,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 21:00",
-                "home": {
-                    "id": 474525,
-                    "score": 0,
-                    "name": "Arosa SC"
-                },
-                "away": {
-                    "id": 9910,
-                    "score": 0,
-                    "name": "Celta Vigo"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T20:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 21:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796241600000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                196169,
-                1109046,
-                1102732
-            ],
-            "discovered_at": "2026-12-02T09:42:20.632995+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.632995+03:30",
-            "final_complete": false
-        },
-        "1000024653": {
-            "match": {
-                "id": 1000024653,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 21:00",
-                "home": {
-                    "id": 189674,
-                    "score": 0,
-                    "name": "Rayo Majadahonda"
-                },
-                "away": {
-                    "id": 8661,
-                    "score": 0,
-                    "name": "Mallorca"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T20:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 21:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796241600000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                1233404
-            ],
-            "discovered_at": "2026-12-02T09:42:20.633045+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.633045+03:30",
-            "final_complete": false
-        },
-        "1000024642": {
-            "match": {
-                "id": 1000024642,
-                "leagueId": 1000005303,
-                "time": "02.12.2026 21:00",
-                "home": {
-                    "id": 8228,
-                    "score": 0,
-                    "name": "Sestao"
-                },
-                "away": {
-                    "id": 10205,
-                    "score": 0,
-                    "name": "Villarreal"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "2nd Round",
-                "status": {
-                    "utcTime": "2026-12-02T20:00:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "02.12.2026 21:00:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796241600000,
-                "_competition_name": "Copa del Rey - 2nd Round"
-            },
-            "tracked_player_ids": [
-                1311915
-            ],
-            "discovered_at": "2026-12-02T09:42:20.633096+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-02T09:42:20.633096+03:30",
+            "next_check_at": "2026-12-07T18:23:16.271200+03:30",
             "final_complete": false
         }
     },
