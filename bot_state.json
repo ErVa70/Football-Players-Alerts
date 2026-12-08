@@ -2030,7 +2030,13 @@
         "1000024657": [],
         "1000024666": [],
         "1000024639": [],
-        "1000024647": []
+        "1000024647": [],
+        "5749779": [
+            "Toni Fernández|BENCH"
+        ],
+        "5887690": [
+            "Sergi Gómez|STARTING XI"
+        ]
     },
     "match_events": {
         "5071387": [
@@ -3852,7 +3858,13 @@
             "Substitution|73|None|889785,1159237|"
         ],
         "5887688": [],
-        "6628833": []
+        "6628833": [],
+        "5749779": [
+            "Substitution|70|None|1665438,924431|"
+        ],
+        "5887690": [
+            "id:14847735|assist|358148"
+        ]
     },
     "final_posts": {
         "5991881": [
@@ -5653,7 +5665,13 @@
         "5887683": [
             "1159237"
         ],
-        "6628833": []
+        "6628833": [],
+        "5749779": [
+            "1665438"
+        ],
+        "5887690": [
+            "358148"
+        ]
     },
     "transfer_monitor": {
         "initialized": true,
@@ -5814,45 +5832,6 @@
         ]
     },
     "monitored_matches": {
-        "5749779": {
-            "match": {
-                "id": 5749779,
-                "leagueId": 55,
-                "time": "07.12.2026 18:30",
-                "home": {
-                    "id": 7881,
-                    "score": 0,
-                    "name": "Venezia"
-                },
-                "away": {
-                    "id": 7943,
-                    "score": 0,
-                    "name": "Sassuolo"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "14",
-                "status": {
-                    "utcTime": "2026-12-07T17:30:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "07.12.2026 18:30:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796664600000,
-                "_competition_name": "Serie A"
-            },
-            "tracked_player_ids": [
-                1665438
-            ],
-            "discovered_at": "2026-12-07T18:23:16.270977+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-07T18:23:16.270977+03:30",
-            "final_complete": false
-        },
         "5749772": {
             "match": {
                 "id": 5749772,
@@ -5932,45 +5911,6 @@
             "next_check_at": "2026-12-07T18:23:16.271105+03:30",
             "final_complete": false
         },
-        "5887690": {
-            "match": {
-                "id": 5887690,
-                "leagueId": 61,
-                "time": "07.12.2026 21:15",
-                "home": {
-                    "id": 9780,
-                    "score": 0,
-                    "name": "Alverca"
-                },
-                "away": {
-                    "id": 8348,
-                    "score": 0,
-                    "name": "Moreirense"
-                },
-                "eliminatedTeamId": null,
-                "statusId": 1,
-                "tournamentStage": "13",
-                "status": {
-                    "utcTime": "2026-12-07T20:15:00.000Z",
-                    "halfs": {
-                        "firstHalfStarted": "07.12.2026 21:15:00"
-                    },
-                    "periodLength": 45,
-                    "started": false,
-                    "cancelled": false,
-                    "finished": false
-                },
-                "timeTS": 1796674500000,
-                "_competition_name": "Liga Portugal"
-            },
-            "tracked_player_ids": [
-                358148
-            ],
-            "discovered_at": "2026-12-07T18:23:16.271153+03:30",
-            "finished_seen_at": null,
-            "next_check_at": "2026-12-07T18:23:16.271153+03:30",
-            "final_complete": false
-        },
         "5868574": {
             "match": {
                 "id": 5868574,
@@ -6008,6 +5948,479 @@
             "discovered_at": "2026-12-07T18:23:16.271200+03:30",
             "finished_seen_at": null,
             "next_check_at": "2026-12-07T18:23:16.271200+03:30",
+            "final_complete": false
+        },
+        "6106301": {
+            "match": {
+                "id": 6106301,
+                "leagueId": 943230,
+                "time": "09.12.2026 18:45",
+                "home": {
+                    "id": 8603,
+                    "score": 0,
+                    "name": "Real Betis"
+                },
+                "away": {
+                    "id": 10171,
+                    "score": 0,
+                    "name": "Como"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T17:45:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 18:45:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796838300000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                195305,
+                743192,
+                427438,
+                1209399
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492237+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6106395": {
+            "match": {
+                "id": 6106395,
+                "leagueId": 943230,
+                "time": "09.12.2026 18:45",
+                "home": {
+                    "id": 6019,
+                    "score": 0,
+                    "name": "Slovan Bratislava"
+                },
+                "away": {
+                    "id": 9728,
+                    "score": 0,
+                    "name": "Shakhtar Donetsk"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T17:45:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 18:45:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796838300000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                540113
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492313+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6106258": {
+            "match": {
+                "id": 6106258,
+                "leagueId": 943230,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 9825,
+                    "score": 0,
+                    "name": "Arsenal"
+                },
+                "away": {
+                    "id": 8633,
+                    "score": 0,
+                    "name": "Real Madrid"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                873289
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492372+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6106407": {
+            "match": {
+                "id": 6106407,
+                "leagueId": 943230,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 9977,
+                    "score": 0,
+                    "name": "LASK"
+                },
+                "away": {
+                    "id": 8695,
+                    "score": 0,
+                    "name": "Fenerbahçe"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                470834
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492430+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6106415": {
+            "match": {
+                "id": 6106415,
+                "leagueId": 943230,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 8588,
+                    "score": 0,
+                    "name": "Lens"
+                },
+                "away": {
+                    "id": 8402,
+                    "score": 0,
+                    "name": "Bodø/Glimt"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                955214
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492484+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6106247": {
+            "match": {
+                "id": 6106247,
+                "leagueId": 943230,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 8650,
+                    "score": 0,
+                    "name": "Liverpool"
+                },
+                "away": {
+                    "id": 9773,
+                    "score": 0,
+                    "name": "FC Porto"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                921253
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492539+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6106302": {
+            "match": {
+                "id": 6106302,
+                "leagueId": 943230,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 8640,
+                    "score": 0,
+                    "name": "PSV Eindhoven"
+                },
+                "away": {
+                    "id": 9906,
+                    "score": 0,
+                    "name": "Atlético Madrid"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "6",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "Champions League"
+            },
+            "tracked_player_ids": [
+                892816
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492594+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "6834163": {
+            "match": {
+                "id": 6834163,
+                "leagueId": 944452,
+                "time": "09.12.2026 18:00",
+                "home": {
+                    "id": 10283,
+                    "score": 0,
+                    "name": "Palmeiras"
+                },
+                "away": {
+                    "id": 6618,
+                    "score": 0,
+                    "name": "Toluca",
+                    "shortName": "Toluca"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "2",
+                "status": {
+                    "utcTime": "2026-12-09T17:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 18:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796835600000,
+                "_competition_name": "FIFA Intercontinental Cup"
+            },
+            "tracked_player_ids": [
+                1339347
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492678+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492678+03:30",
+            "final_complete": false
+        },
+        "6054600": {
+            "match": {
+                "id": 6054600,
+                "leagueId": 9469,
+                "time": "09.12.2026 14:45",
+                "home": {
+                    "id": 1689659,
+                    "score": 0,
+                    "name": "Arkadag"
+                },
+                "away": {
+                    "id": 102101,
+                    "score": 0,
+                    "name": "Al-Jazira"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "Group Stage - Round 6",
+                "status": {
+                    "utcTime": "2026-12-09T13:45:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 14:45:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796823900000,
+                "_competition_name": "AFC Champions League Two - B"
+            },
+            "tracked_player_ids": [
+                535603
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492735+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492965+03:30",
+            "final_complete": false
+        },
+        "5868528": {
+            "match": {
+                "id": 5868528,
+                "leagueId": 1000007645,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 10279,
+                    "score": 0,
+                    "name": "Castellón"
+                },
+                "away": {
+                    "id": 8372,
+                    "score": 0,
+                    "name": "Eibar"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "13",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "LaLiga2"
+            },
+            "tracked_player_ids": [
+                1327733
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492794+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492794+03:30",
+            "final_complete": false
+        },
+        "5868525": {
+            "match": {
+                "id": 5868525,
+                "leagueId": 1000007645,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 494050,
+                    "score": 0,
+                    "name": "FC Andorra"
+                },
+                "away": {
+                    "id": 8661,
+                    "score": 0,
+                    "name": "Mallorca"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "13",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "LaLiga2"
+            },
+            "tracked_player_ids": [
+                1233404
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492850+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492850+03:30",
+            "final_complete": false
+        },
+        "5868531": {
+            "match": {
+                "id": 5868531,
+                "leagueId": 1000007645,
+                "time": "09.12.2026 21:00",
+                "home": {
+                    "id": 7878,
+                    "score": 0,
+                    "name": "Granada"
+                },
+                "away": {
+                    "id": 9867,
+                    "score": 0,
+                    "name": "Tenerife"
+                },
+                "eliminatedTeamId": null,
+                "statusId": 1,
+                "tournamentStage": "13",
+                "status": {
+                    "utcTime": "2026-12-09T20:00:00.000Z",
+                    "halfs": {
+                        "firstHalfStarted": "09.12.2026 21:00:00"
+                    },
+                    "periodLength": 45,
+                    "started": false,
+                    "cancelled": false,
+                    "finished": false
+                },
+                "timeTS": 1796846400000,
+                "_competition_name": "LaLiga2"
+            },
+            "tracked_player_ids": [
+                522234,
+                639133
+            ],
+            "discovered_at": "2026-12-09T01:50:31.492909+03:30",
+            "finished_seen_at": null,
+            "next_check_at": "2026-12-09T01:50:31.492909+03:30",
             "final_complete": false
         }
     },
